@@ -1,0 +1,4 @@
+https://github.com/jstedfast/MailKit/blob/master/FAQ.md
+
+https://support.google.com/accounts/answer/6010255?hl=en
+https://support.google.com/mail/answer/185833?hl=en

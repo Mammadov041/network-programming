@@ -1,0 +1,14 @@
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\bin\Debug\net6.0\SmtpAPP.exe
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\bin\Debug\net6.0\SmtpAPP.deps.json
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\bin\Debug\net6.0\SmtpAPP.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\bin\Debug\net6.0\SmtpAPP.dll
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\bin\Debug\net6.0\SmtpAPP.pdb
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.dll
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\refint\SmtpAPP.dll
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.pdb
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\SmtpAPP.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\MailProtocols\SmtpAPP\obj\Debug\net6.0\ref\SmtpAPP.dll

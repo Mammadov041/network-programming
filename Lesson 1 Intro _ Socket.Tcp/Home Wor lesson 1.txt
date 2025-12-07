@@ -1,0 +1,9 @@
+Tcp - UDP
+protocollar  
+Ip
+Port
+EndPoint
+Socket
+
+
+Bunlari ve dersde danishdiqlarimizi derinlemesine arasdirin

@@ -1,0 +1,114 @@
+// Server terefin kodlari
+// Server Side
+
+using System.Net;
+using System.Net.Sockets;
+using System.Text;
+
+// Server Herhansisa bir EntPoint uzerinde gelecek olan Requstleri gozleyir ve cavab verir.
+var listener = new Socket(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Tcp);
+
+
+// Server hansi endpoint uzerinde requstleri qebul edecek
+var ip = IPAddress.Parse("10.1.18.1");
+var port = 27001;
+//var port = 45678;
+
+var endPoint = new IPEndPoint(ip, port);
+listener.Bind(endPoint);
+
+
+// gelen request-lerin dinlenmesi
+
+// Backlog - eyni anda servere gelen request sayina nezaret etmek ucundur.
+listener.Listen();
+
+while (true)
+{
+    Console.WriteLine($"Server EndPoint: {listener.LocalEndPoint}");
+
+    // Gelen requestin qebul edilmesi
+    var client = listener.Accept();
+    
+
+        _ = Task.Run(() =>
+     {
+         Console.WriteLine($"Client Connected: {client.RemoteEndPoint}");
+
+         //
+         var buffer = new byte[1024];
+         var len = 0;
+         var msg = "";
+
+         while (true)
+         {
+             len = client.Receive(buffer);
+
+             msg = Encoding.UTF8.GetString(buffer, 0, len);
+             Console.WriteLine($"Client ({client.RemoteEndPoint}): {msg}");
+         }
+     });
+
+}
+
+
+
+
+
+// Client terefin kodlari
+// Client Side
+
+
+using System.Net;
+using System.Net.Sockets;
+using System.Text;
+
+var client = new Socket(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Tcp);
+
+
+// Clientin Requst atacaqi IpEndPoint
+var ip = IPAddress.Parse("10.1.18.1");
+var port = 27001;
+
+
+var ipEndPoint = new IPEndPoint(ip, port);
+
+// Clientin Servere qoshulmasi
+try
+{
+    client.Connect(ipEndPoint);
+
+    if(client.Connected)
+    {
+        Console.WriteLine("Client Connected to Server");
+
+        while(true)
+        {
+            Console.Write("Enter your Message: ");
+            var message = Console.ReadLine();
+
+            byte[]? buffer = Encoding.UTF8.GetBytes(message);
+
+            client.Send(buffer);
+        }
+    }
+    else
+    {
+        Console.WriteLine("Not Connected");
+    }
+}
+catch(Exception ex)
+{
+    Console.WriteLine("Error not Connected");
+    Console.WriteLine(ex.Message);
+}
+
+
+
+
+
+
+
+
+
+

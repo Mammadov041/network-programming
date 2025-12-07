@@ -1,0 +1,10 @@
+Dersde Ishlediyimiz Cat app server ve client terefi inkishaf etdirin. 
+
+
+Ister console ister wpf....
+User Qwosulanda Birinci adini daxil etsin. userleri server terefde ozune verdiyi ad altinda saxlayin.
+
+client  kime mesaj yazacaqsa adini daxil etsin.
+
+
+

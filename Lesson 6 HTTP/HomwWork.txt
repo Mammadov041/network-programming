@@ -1,0 +1,2 @@
+Sinifde Ishlediyimiz kimi Http protocolu vasitesi ile. Oz Web sehifeleriniz arasinda gezmeyi realizasiya edin.
+En azi 10 sehife olsun sehifeleri ifler ile yox dynamic argorithm ile secmeyi yazin. duzgun link verilmedikde 404   sehifesine atin.

@@ -1,0 +1,178 @@
+====OSI Model===========================================================================================================
+
+Layer 7) (Data) Application - HTTP, SMTP, FTP
+
+	7.1) Protocol-u teyin edir.
+	7.2) HTTP, SMTP, FTP - bunlar TCP-nin uzerinde qurulub.
+
+Layer 6) (Data) Presentation
+
+	6.1) Translator (Data Convert olur. Binary,Json,Xml)
+	6.2) Data Compression (Data Zip or Data UnZip)
+	6.3) Encrypt/Decrypt
+
+Layer 5) (Data) Session - Authentication, Authorization
+
+	5.1) Connection-a baxir.
+
+Layer 4) (Segments) Transport - TCP, UDP (Internete chixish)
+
+	4.1) TCP (Transmission Control Protocol)
+
+		TCP-nin Ozellikleri:
+		   a) Handshake-i var, elaqenin qurulmasina baxir, eger elaqe qurulmayibsa melumati gondermeye bashlamir.
+
+		   b) Sequence of Data var, melumatlari nomreleyib hisse-hisse gonderir,
+		      gondermede hansisa nomreli hissede problem yashanibsa, yeniden gonderir,
+		      yeni melumatin catmasina 100% -dir.( Feedback ile yoxlayir, melumat chatib ya yox.)
+
+		   c) Error Checking-i var, eger melumatin gonderilmesinde problem yaransa warning verir.
+
+		   d) Baglanti itende, tekrar baglanib, qaldigin yerden davam ede bilir.
+
+		   e) TCP-in Flag-lari var.
+
+		   e) Menfi ceheti: Suret baximindan zeifdir.
+
+
+	4.2) UDP (User Datagram Protocol)
+		UDP-nin Ozellikleri:
+		   a) Suretlidir, Sadedir, Melumati sadece gonderir.
+		   b) TCP-de olan musbet ozellikler bunda yoxdur.
+		   c) Qarshi terefe baglanmana bilmeyende ICMP cavab verirki baglana bilmedi.
+		   d) UDP ile esasen Media, Audio fayllar gonderilir.
+
+
+	4.3) Transport hemde, A ile B arasindaki melumatin oturulme suretini de tenzimleyir.
+		Meselen: Birinde oturme sureti 100 mbit, digerinde qebul etme sureti 30 mbit-dise, sureti 30mbit teyin edir.
+
+Layer 3) (Packets) Network - IP (Internet Protocol)
+
+	3.1) Paket emele gelir, pakete gonderenin ve qebul edenin Ip adresleri yazilir.
+		Ipv4, Ipv6
+		Router
+
+Layer 2) (Frames) Data link - MAC
+
+	2.1) Frame emele gelir, frame-e gonderenin ve qebul edenin MAC (switch) adresleri yazilir.
+
+Layer 1) (Bits) Physical
+
+	1.1) NIC (Network Interface Cart)
+
+
+
+Qeyd: Layer 7-den Layer 1-e enme ishlemine Encapsulation, eksine ise Decapsulation deyilir.
+
+
+
+
+===TCP/IP==========================OSI Model============================================================================
+
+
+Application Layer               (Application, Presentation, Session)
+Transport Layer                 (Transport)
+Internet Layer                  (Network)
+Network Access(Link) Layer      (Data link, Physical)
+
+
+
+===Ports================================================================================================================
+
+
+21)   FTP    (File Transfer Protocol)
+22)   SSH
+23)   Telnet
+25)   SMTP:  (Simple Mail Transfer Protocol)
+80)   HTTP:  (Hypertext Transfer Protocol)
+443)  HTTPS: (With Security)
+3389) RDP:   (Remote Desktop Protocol)
+?)    RTP    (Real-time Transport Protocol) = UDP-nin uzerinde qurulub.Melumatlar ardicilliq olaraq gonderilir.
+
+
+
+===Server===============================================================================================================
+
+
+Bir komputerin Server kimi ishleye bilmesi ucun lazim olanlar:
+1) OS (Windows, Linux, Mac)
+2) HTTP Server (IIS, Apache, NGNIX)
+3) Translator (ASPx, PHP ve s)
+4) Db (optional)
+
+
+
+===TCP Header Format (20-60 bytes)======================================================================================
+
+1) Source port
+2) Destination port
+3) Sequence number        (gonderilen data-lar nomrelenir,melumat itkisi olmasin.)
+4) Acknowledgement number (handshake gore)
+5) Checksum
+6) Options
+7) Data (optional)
+8) Flags
+9) others
+
+
+
+===UDP Header Format (32 bits)==========================================================================================
+
+1) Source port
+2) Destination port
+3) Lenght
+4) Checksum
+
+
+
+===Socket===ProtocolType.IP/Udp,Tcp=====================================================================================
+
+
+Socket, şəbəkədə işləyən iki proqram arasındakı ikitərəfli rabitə əlaqəsinin bir uc nöqtəsidir.(end pointdir)
+
+
+
+
+
+===TcpListener===and===TcpClient========================================================================================
+
+
+
+
+
+
+===UdpClient============================================================================================================
+
+
+
+
+
+
+===Anlayishlar==========================================================================================================
+
+Elaqeler uchun:
+
+Unicast    - One to One 
+Broadcast  - One to All    (example: 10.13.11.255) (Sonu 255 olmalidir, SubnetMask-dan asli olaraq deyishir.)
+Multicast  - One to Many   (from 224.0.0.0 to 239.255.255.255)
+
+
+
+===Qeydler==============================================================================================================
+
+1) Bir IP Address-in 65535 dene portu olur.
+
+
+
+===Streams==============================================================================================================
+
+Stream (Base)
+FileStream
+MemoryStream
+BufferedStream
+NetworkStream
+
+TextReader, TextWriter
+StreamReader, StreamWriter
+BinaryReader, BinaryWriter
+StringReader, StringWriter

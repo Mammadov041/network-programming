@@ -1,0 +1,21 @@
+// Old Version
+
+
+using System.Net;
+using System.Reflection.PortableExecutable;
+
+//var client = new WebClient();
+//var response = client.DownloadString("https://logbook.itstep.org/#/presents");
+//Console.WriteLine(response);
+
+
+
+
+HttpWebRequest request = HttpWebRequest.CreateHttp("https://logbook.itstep.org/#/presents");
+// request.Method = "GET";
+
+var response = request.GetResponse();
+
+var stream = response.GetResponseStream();
+using var reader = new StreamReader(stream);
+Console.WriteLine(reader.ReadToEnd());
